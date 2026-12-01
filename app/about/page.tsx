@@ -21,6 +21,10 @@ export default function AboutPage() {
         </p>
 
         <p style={{ fontSize: 16, lineHeight: 1.7, color: "#e8edf5", margin: "0 0 10px" }}>
+          DontCloneMeTom.com helps people find real adoptable dogs and links each one to the
+          rescue or shelter that handles its adoption.
+        </p>
+        <p style={{ fontSize: 16, lineHeight: 1.7, color: "#e8edf5", margin: "0 0 10px" }}>
           Tom Brady reminded millions of people how much a dog can mean to a family.
         </p>
         <p style={{ fontSize: 16, lineHeight: 1.7, color: "#e8edf5", margin: "0 0 10px" }}>
