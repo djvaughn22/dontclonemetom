@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="112" fill="#0b1220"/>
-  <rect x="26" y="26" width="460" height="460" rx="96" fill="none" stroke="#2DD4BF" stroke-width="18"/>
-  <text x="256" y="276" text-anchor="middle" dominant-baseline="central" font-size="264" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🐾</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" fill="#0b1220"/><g transform="translate(0 0) scale(2.8444444444444446)" fill="#2DD4BF"><ellipse cx="90" cy="117" rx="36" ry="31"/><ellipse cx="41" cy="73" rx="15" ry="19" transform="rotate(-24 41 73)"/><ellipse cx="75" cy="51" rx="15" ry="19"/><ellipse cx="107" cy="51" rx="15" ry="19"/><ellipse cx="139" cy="73" rx="15" ry="19" transform="rotate(24 139 73)"/></g></svg>

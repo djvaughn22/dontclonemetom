@@ -59,9 +59,9 @@ export default function AboutPage() {
         </Link>
 
         <p style={{ fontSize: 12.5, lineHeight: 1.7, color: "#64748b", margin: 0 }}>
-          DontCloneMeTom.com is an independent project by{" "}
-          <a href="https://openmirrorllc.com" style={{ color: A, textDecoration: "none" }}>Open Mirror LLC</a>.
-          It is not affiliated with, sponsored by, or endorsed by Tom Brady, Colossal
+          Created by{" "}
+          <a href="https://openmirrorllc.com/about-open-mirror" style={{ color: A, textDecoration: "none" }}>Open Mirror LLC</a>.
+          DontCloneMeTom.com is not affiliated with, sponsored by, or endorsed by Tom Brady, Colossal
           Biosciences, ViaGen Pets, the NFL, the New England Patriots, the Tampa Bay Buccaneers,
           or any related trademark owner.
         </p>
